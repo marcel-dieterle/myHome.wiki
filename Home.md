@@ -1,6 +1,6 @@
 ##myHome
 ###Environment
-+ PHP/SQLITE based webpage hosted on a raspberry pi 3
+PHP/SQLITE based webpage hosted on a raspberry pi 3
 
 ###Functions
 ####Philips Hue Api
